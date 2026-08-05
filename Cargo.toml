@@ -1,0 +1,6 @@
+[workspace]
+resolver = "3"
+members = ["crates/library"]
+
+[workspace.package]
+edition = "2024"
